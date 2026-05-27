@@ -1,0 +1,6 @@
+{
+  "name": "AI-Based Scholarship Management System",
+  "description": "A premium scholarship recommendation and management platform with AI-based matching, offline center tracking, and administrative controls.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
